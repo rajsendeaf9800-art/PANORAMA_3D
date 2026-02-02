@@ -1,1 +1,0 @@
-# PANORAMA_3D
